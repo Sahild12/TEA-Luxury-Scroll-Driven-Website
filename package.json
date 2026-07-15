@@ -1,10 +1,10 @@
 {
   "name": "tea",
   "version": "1.0.0",
-  "description": "TEA — luxury scroll-driven narrative website",
+  "description": "TEA \u2014 luxury scroll-driven narrative website",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "keywords": [],
   "author": "",

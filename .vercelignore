@@ -4,5 +4,7 @@
 node_modules
 resourcess-assets
 .git
-MASTER-PROMPT.md
+.gitignore
+.env
+.env.example
 server.js
